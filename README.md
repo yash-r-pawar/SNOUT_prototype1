@@ -8,5 +8,8 @@ PCB designers: Yash Pawar & Saket Vishvanath
 - Future Tasks:
   - Chemical Sensor Module Design
  
+MQ sensor spreadsheet: https://docs.google.com/document/d/1WxxYH2gU7Pd9VmdtscAi4bh86LN_FRYd6QYzOM1a1H0/edit?tab=t.0 
+MQ sensor module aide: https://circuitdigest.com/microcontroller-projects/interfacing-mq2-gas-sensor-with-arduino 
+
 
 Date: 12/12/26
