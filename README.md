@@ -1,2 +1,12 @@
 # SNOUT_prototype1
 This repository contains the PCB schematics for the 2027 Electric Airborne Chemical Detection robot
+PCB designers: Yash Pawar & Saket Vishvanath
+
+- KICAD symbols completed: MQ-2, MQ-3, MQ-4, MQ-5
+- KICAD symbols to-be completed: MQ-6, MQ-7, MQ-8, MQ-135
+
+- Future Tasks:
+  - Chemical Sensor Module Design
+ 
+
+Date: 12/12/26
