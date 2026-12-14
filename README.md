@@ -2,8 +2,7 @@
 This repository contains the PCB schematics for the 2027 Electric Airborne Chemical Detection robot
 PCB designers: Yash Pawar & Saket Vishvanath
 
-- KICAD symbols completed: MQ-2, MQ-3, MQ-4, MQ-5
-- KICAD symbols to-be completed: MQ-6, MQ-7, MQ-8, MQ-135
+- KICAD symbols completed: MQ-2, MQ-3, MQ-4, MQ-5, MQ-6, MQ-7, MQ-8, MQ-135
 
 - Future Tasks:
   - Chemical Sensor Module Design
@@ -12,4 +11,5 @@ MQ sensor spreadsheet: https://docs.google.com/document/d/1WxxYH2gU7Pd9VmdtscAi4
 MQ sensor module aide: https://circuitdigest.com/microcontroller-projects/interfacing-mq2-gas-sensor-with-arduino 
 
 Contributors: Yash Pawar and Sri Saket Vishwanath
+
 Date: 12/12/26
