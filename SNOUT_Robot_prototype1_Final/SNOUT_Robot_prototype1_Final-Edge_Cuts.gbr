@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-24T15:24:51-06:00*%
+%TF.ProjectId,SNOUT_Robot_prototype1_Final,534e4f55-545f-4526-9f62-6f745f70726f,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-24 15:24:51*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X67005200Y-33832800D02*
+X125044200Y-33832800D01*
+X125044200Y-183184800D01*
+X67005200Y-183184800D01*
+X67005200Y-33832800D01*
+M02*
